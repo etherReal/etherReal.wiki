@@ -17,7 +17,7 @@ It is modelled on participatory economics and Jury service. To have an EtherRe.a
 `sortition (also known as allotment) {is the process of selecting officers as a random sample from a larger pool of candidates }`
 
 
-EtherRe.al uses Sortition to 'conscript' people into vouching for the EtherRe.al_IDs of other users. If a user declines their "calls to 'Jury Service' " too often their EtherRe.al_ID will decay (Think DNS propogation in reverse). Each participating account will have to perform EtherRe.al validation at random intervals, to building up their “Identity” and “Persistence” (proof of work) that will be harder and harder to fake and more and more precious to preserve.  In the early stages every participant would go and VouchSafe 5 or 10 people a year, which means that everyone will be vouched for by 10 to 20 people per year.  That is the ten people they visit and the 10 people that visit them.  across a modern population that is a BIG number of authentications. 
+EtherRe.al uses Sortition to 'conscript' people into vouching for the EtherRe.al_IDs of other users. If a user declines their "calls to 'Jury Service' " too often their EtherRe.al_ID will decay (Think DNS propogation in reverse). Each participating account will have to perform EtherRe.al validation at random intervals, to building up their “Identity” and “Persistence” (proof of work) that will be harder and harder to fake and more and more precious to preserve.  
 
 
 ## An Example of EtherRe.al for proof of Personal Identity.
