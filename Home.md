@@ -12,11 +12,11 @@ It is modelled on participatory economics and Jury service. To have an EtherRe.a
 
 `Vouch { To warrant; to maintain by affirmations; to attest; to affirm. } Safe {  Conferring safety; securing from harm; not exposing to danger; confining securely; to be relied upon.}`
 
-If a user declines their "calls to 'Jury Service' " too often their EtherRe.al_ID will eventually decay (Think DNS propogation in reverse). Each participating account will have to perform EtherRe.al validation at random intervals, to building up their “Identity” and “Persistence” (proof of work) that will be harder and harder to fake and more and more precious to preserve.  In the early stages every participant would go and VouchSafe 5 or 10 people a year, which means that everyone will be vouched for by 10 to 20 people per year.  That is the ten people they visit and the 10 people that visit them.  across a modern population that is a BIG number of authentications. 
-
-## Sortition. 
-`Sortition (which in itself is a useful feature for all sorts of aps to have) is used by EtherRe.al to 'conscript' people into vouching for the EtherRe.al_IDs of other users.`
 `sortition (also known as allotment) {is the process of selecting officers as a random sample from a larger pool of candidates }`
+
+
+EtherRe.al uses Sortition to 'conscript' people into vouching for the EtherRe.al_IDs of other users.`If a user declines their "calls to 'Jury Service' " too often their EtherRe.al_ID will eventually decay (Think DNS propogation in reverse). Each participating account will have to perform EtherRe.al validation at random intervals, to building up their “Identity” and “Persistence” (proof of work) that will be harder and harder to fake and more and more precious to preserve.  In the early stages every participant would go and VouchSafe 5 or 10 people a year, which means that everyone will be vouched for by 10 to 20 people per year.  That is the ten people they visit and the 10 people that visit them.  across a modern population that is a BIG number of authentications. 
+
 
 ## An Example of EtherRe.al for proof of Personal Identity.
 Alice and Bob live less than 20miles apart and have each signed up to EtherRe.al (remember you want an ID you have to VouchSafe others too). The system randomly assigns Bob to validate Alice, Craig (one or many random referees in some distant geographic location) is nominated to oversee the interaction. Alice and Bob are each given cryptographic secrets to exchange so that the referees can validate that they have genuinely met in the real world. Alice and Bob are offered a zero knowledge communication channel which is escrowed through Craig who is the man-in-the-middle and can see all their coms in the clear to prevent them opening a back channel and defrauding the system.
@@ -38,5 +38,7 @@ Jurors will be paired by geographic location which means that communities (or us
 
 The VouchSafe system records the validated information but EtherRe.al handles the history of interactions, and coordinates the 'jurors'.
 {A body of people, selected according to law, impaneled and sworn to inquire into and try any matter of fact. }
+
+## Sortition. 
 
 **Sortition** could be used for all sorts of things besides identity, including leveraging pre existing centrally run qualification and administration systems as well as to validate quality of work, provenance, births and deaths, organising the cleaning of the streets or anything else real world that someone needed to be distributed in any system.
