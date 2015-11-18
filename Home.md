@@ -1,8 +1,8 @@
-# The Problem is how to give people ownership of their keys.
-## and how to know that the keys you see belong to a Human
+# The Problem is how to give people ownership of their cryptographic keys.
+## and how to know that the keys you see belong to a Human and not a bot
 
-Possession is 100% of the Law when it comes to Cash and Bitcoin but humans have a more nuanced view of property than that. So how do we stop the bots, server farms, and script kiddies from spamming any reputation or voting system?
-That is where EtherRe.al comes in.
+Possession is 9/10ths of the Law when it comes to Cash and 100% for Bitcoin, but humans have a more nuanced view of property than that. So how do we stop the bots, server farms, and script kiddies from spamming any reputation or voting system to death?
+That is where **EtherRe.al** comes in.
 
 
 EtherRe.al will be a Ðecentralised and Ðistributed Authentication system that creates associations between Physical Information (People, Documents, Objects) and Digital keys.
